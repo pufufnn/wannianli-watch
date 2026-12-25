@@ -1,0 +1,43 @@
+{
+    "package": "com.pufu.wannianli",
+    "name": "万年历",
+    "versionName": "1.7.1",
+    "versionCode": 9,
+    "appCategory": [
+        "utilities"
+    ],
+    "icon": "/assets/images/logo.png",
+    "features": [
+        {
+            "name": "blueos.app.appmanager.router"
+        },
+        {
+            "name": "system.router"
+        },
+        {
+            "name": "system.storage"
+        }
+    ],
+    "permissions": [
+        {
+            "name": "watch.permission.DEVICE_INFO"
+        }
+    ],
+    "deviceTypeList": [
+        "watch-square"
+    ],
+    "config": {
+        "designWidth": 390
+    },
+    "router": {
+        "entry": "pages/Demo",
+        "pages": {
+            "pages/Demo": {
+                "component": "index"
+            }
+        }
+    },
+    "display": {
+        "backgroundColor": "#0d1118"
+    }
+}
